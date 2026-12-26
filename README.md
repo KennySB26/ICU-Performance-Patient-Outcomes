@@ -4,6 +4,7 @@ Healthcare data analytics project evaluating ICU performance and patient outcome
 
 ## Project Overview
 This healthcare analytics project evaluates intensive care unit performance and patient outcomes using Power BI. The objective is to identify clinical trends and generate actionable insights that could support evidence-based decision-making in healthcare organizations.
+ICU Power BI Project.pbix
 
 ## Project Objectives
 - Evaluate ICU patient outcomes.
