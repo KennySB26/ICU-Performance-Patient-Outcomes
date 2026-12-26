@@ -86,3 +86,10 @@ Interactive dashboards and filters were developed to explore clinical outcomes a
 
 ## About the Analyst
 As a respiratory therapist with ICU experience and a graduate student pursuing a master's degree in Healthcare Analytics, I am interested in leveraging clinical knowledge and analytical skills to improve patient outcomes and support healthcare decision-making.
+## Download Interactive Power BI Report
+
+[Download the Power BI Report (.pbix)](
+)
+
+Open the downloaded file using Microsoft Power BI Desktop
+to explore the interactive dashboards, slicers, and visualizations.
